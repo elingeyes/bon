@@ -1,0 +1,31 @@
+COMO AGREGAR UN PERSONAJE (no hace falta programar)
+====================================================
+1. Copia la carpeta  _PLANTILLA  y ponle el nombre de tu personaje, por ejemplo  mago
+   (solo letras, numeros, _ o -; sin espacios ni tildes).
+2. Reemplaza las imagenes de esa carpeta por las tuyas (PNG con fondo transparente):
+     quieto.png     imagen del personaje en reposo          (OBLIGATORIA)
+     proyectil.png  lo que lanza                            (OBLIGATORIA)
+     apuntar.png    animacion al cargar / apuntar           (opcional, se queda en el ultimo cuadro)
+     lanzar.png     animacion al lanzar                     (opcional)
+     golpeado.png   animacion al recibir un golpe           (opcional)
+     derrota.png    animacion del K.O.                      (opcional)
+     victoria.png   animacion del ganador, en bucle         (opcional)
+3. Edita personaje.json (nombre, vida, peso, daño, habilidad, etc.). Todo es opcional.
+   Cada animacion se declara con "fotogramas" y "fps" (o "duracion"), y puede llevar "bucle" e "interpolar".
+   Habilidades: precision, rafaga, temblor, explosivo, veneno (ver _PLANTILLA/personaje.json).
+   Tip: "python tools/generar_sprites.py" crea tiras provisionales (apuntar, lanzar, golpeado, derrota, victoria)
+   a partir de tu quieto.png para que veas el personaje animado mientras haces el arte final.
+4. Agrega el nombre de la carpeta a  personajes/index.json :
+     ["arquero", "gigante", "ninja", "mago", "alquimista"]
+5. Ejecuta el juego: aparece en la pantalla de seleccion.
+
+REGLAS DE LAS IMAGENES
+ - El personaje y el proyectil deben MIRAR / APUNTAR A LA DERECHA.
+ - Una animacion es UNA tira horizontal de cuadros del mismo tamano en un solo PNG:
+       [ cuadro1 | cuadro2 | cuadro3 | cuadro4 ]   -> "fotogramas": 4
+   El ancho del PNG debe dividirse exacto entre los fotogramas.
+ - quieto, lanzar y golpeado deben tener la misma proporcion de cuadro.
+ - Maximo 4096 px de ancho o alto por imagen.
+
+SI ALGO FALLA: el juego no se cae. El personaje con error no aparece y la pantalla de
+seleccion muestra el motivo abajo (tambien en el log: etiqueta "Personajes").

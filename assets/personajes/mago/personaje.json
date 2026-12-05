@@ -1,0 +1,48 @@
+{
+  "nombre": "Mago",
+  "vida": 90,
+  "peso": 0.8,
+  "altura": 2.1,
+  "quieto": {
+    "fotogramas": 4,
+    "fps": 5
+  },
+  "apuntar": {
+    "fotogramas": 3,
+    "fps": 10
+  },
+  "lanzar": {
+    "fotogramas": 4,
+    "fps": 14
+  },
+  "golpeado": {
+    "fotogramas": 3,
+    "fps": 12
+  },
+  "derrota": {
+    "fotogramas": 4,
+    "fps": 8
+  },
+  "victoria": {
+    "fotogramas": 4,
+    "fps": 8,
+    "interpolar": true
+  },
+  "habilidad": {
+    "tipo": "explosivo",
+    "radio": 1.7,
+    "dano": 8
+  },
+  "proyectil": {
+    "largo": 0.8,
+    "dano": 15,
+    "velocidad": 0.95,
+    "gravedad": 0.8,
+    "masa": 0.8,
+    "estela": [
+      1,
+      0.55,
+      0.15
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "nombre": "Arquero",
+  "vida": 100,
+  "peso": 1.0,
+  "apuntar": {
+    "fotogramas": 3,
+    "fps": 10
+  },
+  "lanzar": {
+    "fotogramas": 4,
+    "fps": 14
+  },
+  "golpeado": {
+    "fotogramas": 3,
+    "fps": 12
+  },
+  "derrota": {
+    "fotogramas": 4,
+    "fps": 8
+  },
+  "victoria": {
+    "fotogramas": 4,
+    "fps": 8,
+    "interpolar": true
+  },
+  "habilidad": {
+    "tipo": "precision",
+    "bono_cabeza": 0.3
+  },
+  "proyectil": {
+    "dano": 20,
+    "estela": [
+      1,
+      1,
+      0.85
+    ],
+    "masa": 1.0
+  },
+  "quieto": {
+    "fotogramas": 4,
+    "fps": 5
+  }
+}

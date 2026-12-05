@@ -1,0 +1,49 @@
+{
+  "nombre": "Ninja",
+  "vida": 88,
+  "peso": 0.7,
+  "altura": 1.8,
+  "quieto": {
+    "fotogramas": 4,
+    "duracion": 0.15
+  },
+  "apuntar": {
+    "fotogramas": 3,
+    "fps": 14
+  },
+  "lanzar": {
+    "fotogramas": 4,
+    "fps": 18
+  },
+  "golpeado": {
+    "fotogramas": 3,
+    "fps": 12
+  },
+  "derrota": {
+    "fotogramas": 4,
+    "fps": 9
+  },
+  "victoria": {
+    "fotogramas": 4,
+    "fps": 10,
+    "interpolar": true
+  },
+  "habilidad": {
+    "tipo": "rafaga",
+    "bono_combo": 0.15
+  },
+  "proyectil": {
+    "largo": 0.5,
+    "dano": 9,
+    "velocidad": 1.15,
+    "gravedad": 0.9,
+    "cantidad": 3,
+    "abanico": 8,
+    "masa": 0.5,
+    "estela": [
+      0.8,
+      0.8,
+      0.95
+    ]
+  }
+}

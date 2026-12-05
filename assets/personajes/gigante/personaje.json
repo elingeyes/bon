@@ -1,0 +1,48 @@
+{
+  "nombre": "Gigante",
+  "vida": 115,
+  "peso": 1.8,
+  "altura": 2.5,
+  "apuntar": {
+    "fotogramas": 3,
+    "fps": 8
+  },
+  "lanzar": {
+    "fotogramas": 4,
+    "fps": 12
+  },
+  "golpeado": {
+    "fotogramas": 3,
+    "fps": 10
+  },
+  "derrota": {
+    "fotogramas": 4,
+    "fps": 7
+  },
+  "victoria": {
+    "fotogramas": 4,
+    "fps": 7,
+    "interpolar": true
+  },
+  "habilidad": {
+    "tipo": "temblor",
+    "radio": 2.2,
+    "dano": 6
+  },
+  "proyectil": {
+    "largo": 0.6,
+    "dano": 19,
+    "velocidad": 0.9,
+    "gravedad": 1.15,
+    "masa": 1.8,
+    "estela": [
+      0.75,
+      0.65,
+      0.5
+    ]
+  },
+  "quieto": {
+    "fotogramas": 4,
+    "fps": 5
+  }
+}

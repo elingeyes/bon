@@ -1,0 +1,46 @@
+{
+  "_AYUDA": "Copia esta carpeta, cambiale el nombre y editala. Las claves que empiezan con _ se ignoran. TODO es opcional salvo las imagenes quieto.png y proyectil.png.",
+  "nombre": "Mi Personaje",
+  "_nombre": "Texto que se muestra en el menu. Puede llevar tildes y ñ.",
+  "vida": 100,
+  "_vida": "Puntos de vida (entero mayor que 0). Referencia: 75 fragil ... 150 tanque.",
+  "peso": 1.0,
+  "_peso": "1 = normal. Mas pesado = los golpes lo empujan menos y el K.O. lo lanza menos lejos (0.3 a 5). No cambia el daño.",
+  "altura": 2.0,
+  "_altura": "Alto en el juego (la pantalla mide 9). Tambien define el tamaño del cuerpo que se puede golpear.",
+  "hitbox_ancho": 0.8,
+  "origen_disparo": [
+    0.35,
+    0.68
+  ],
+  "quieto": {
+    "archivo": "quieto.png",
+    "fotogramas": 1,
+    "duracion": 0.15
+  },
+  "_animaciones": "Estados opcionales: apuntar, lanzar, golpeado, derrota, victoria. Cada uno es una tira horizontal de cuadros en su PNG (apuntar.png, lanzar.png...). Ejemplo: \"lanzar\": { \"fotogramas\": 4, \"fps\": 14 }. Claves: fotogramas, fps (o duracion en segundos por cuadro; no ambas), bucle (true/false), interpolar (true/false: mezcla suave entre cuadros). Si falta un estado se usa 'quieto' con efectos automaticos (inclinacion al apuntar, golpe al lanzar, saltito de victoria).",
+  "_ejemplo_apuntar": {
+    "fotogramas": 3,
+    "fps": 10
+  },
+  "habilidad": {
+    "tipo": "ninguna"
+  },
+  "_habilidad": "tipo: ninguna | precision (bono_cabeza) | rafaga (bono_combo, para cantidad > 1) | temblor (radio, dano) | explosivo (radio, dano) | veneno (dano, turnos, radio). Ejemplo: { \"tipo\": \"veneno\", \"dano\": 4, \"turnos\": 3, \"radio\": 1.4 }",
+  "proyectil": {
+    "archivo": "proyectil.png",
+    "largo": 0.7,
+    "dano": 20,
+    "velocidad": 1.0,
+    "gravedad": 1.0,
+    "cantidad": 1,
+    "abanico": 0,
+    "masa": 1.0,
+    "estela": [
+      1,
+      1,
+      1
+    ]
+  },
+  "_proyectil": "largo: tamaño. dano: daño BASE (luego se multiplica por zona, distancia y potencia; tope 45% de la vida del rival por impacto). velocidad: 1 normal. gravedad: 1 normal, 0.7 flota. cantidad: proyectiles por tiro (1 a 5). abanico: grados entre ellos. masa: 1 = flecha; pesado casi no se desvia con el viento y rompe mas rapido las rocas; ligero al reves. estela: color [r,g,b] de 0 a 1."
+}

@@ -1,0 +1,49 @@
+{
+  "nombre": "Alquimista",
+  "vida": 95,
+  "peso": 1.0,
+  "altura": 1.9,
+  "quieto": {
+    "fotogramas": 4,
+    "fps": 5
+  },
+  "apuntar": {
+    "fotogramas": 3,
+    "fps": 10
+  },
+  "lanzar": {
+    "fotogramas": 4,
+    "fps": 14
+  },
+  "golpeado": {
+    "fotogramas": 3,
+    "fps": 12
+  },
+  "derrota": {
+    "fotogramas": 4,
+    "fps": 8
+  },
+  "victoria": {
+    "fotogramas": 4,
+    "fps": 8,
+    "interpolar": true
+  },
+  "habilidad": {
+    "tipo": "veneno",
+    "dano": 4,
+    "turnos": 3,
+    "radio": 1.4
+  },
+  "proyectil": {
+    "largo": 0.55,
+    "dano": 12,
+    "velocidad": 0.9,
+    "gravedad": 1.1,
+    "masa": 0.9,
+    "estela": [
+      0.4,
+      0.9,
+      0.3
+    ]
+  }
+}
